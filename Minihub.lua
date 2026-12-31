@@ -1,4 +1,3 @@
-# Minihub
 --[[
 	Mini Hub v2 | Roblox Delta
 	Move     : Fly, Noclip, Speed, Infinite Jump, High Jump, Auto jump/walk, Fake lag, TP to target player, Click-TP tool
