@@ -1,4 +1,4 @@
---[[
+#minihub--[[
 	Mini Hub v2 | Roblox Delta
 	Move     : Fly, Noclip, Speed, Infinite Jump, High Jump, Auto jump/walk, Fake lag, TP to target player, Click-TP tool
 	Combat   : Aimbot, Wall Check, Team Check, FOV, Aim Part, Hitbox expander, Kill aura, Trigger bot, Auto clicker, Invisible
